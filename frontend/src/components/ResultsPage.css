@@ -1,0 +1,118 @@
+.results-page {
+  min-height: 100vh;
+  background: 
+    radial-gradient(ellipse at top, hsl(var(--cosmic-purple) / 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom, hsl(var(--cosmic-blue) / 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at left, hsl(var(--cosmic-pink) / 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at right, hsl(var(--cosmic-gold) / 0.05) 0%, transparent 50%),
+    linear-gradient(135deg, hsl(var(--background)) 0%, hsl(240 10% 2%) 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.results-page .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Заголовок результатов */
+.results-header {
+  background: linear-gradient(135deg, 
+    hsl(var(--cosmic-purple) / 0.1) 0%, 
+    hsl(var(--cosmic-blue) / 0.1) 100%);
+  border: 2px solid hsl(var(--cosmic-purple) / 0.3);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header-text {
+  flex: 1;
+  min-width: 200px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Футер результатов */
+.results-footer {
+  background: linear-gradient(135deg, 
+    hsl(var(--cosmic-gold) / 0.05) 0%, 
+    hsl(var(--cosmic-silver) / 0.05) 100%);
+  border: 2px solid hsl(var(--cosmic-gold) / 0.2);
+  text-align: center;
+}
+
+.footer-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Анимации */
+.results-page .card-fade-in {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.results-page .card-fade-in:nth-child(1) { animation-delay: 0.1s; }
+.results-page .card-fade-in:nth-child(2) { animation-delay: 0.2s; }
+.results-page .card-fade-in:nth-child(3) { animation-delay: 0.3s; }
+.results-page .card-fade-in:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .results-page .container {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+  
+  .header-content {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+  
+  .header-actions {
+    justify-content: center;
+  }
+  
+  .footer-actions {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .results-page .container {
+    padding: 0.5rem;
+    gap: 1rem;
+  }
+  
+  .header-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": "63226386-0b0f-4fee-b8ca-280d1998849d",
+  "title": "фывфыв",
+  "description": "",
+  "created_at": "2025-10-23T20:11:40.252270",
+  "chart_data": {
+    "date": "1993-05-13",
+    "time": "12:45",
+    "location": {
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "tz": "+03:00"
+    },
+    "planets": {
+      "Sun": {
+        "sign": "Taurus",
+        "lon": 52.64,
+        "lat": 0,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Moon": {
+        "sign": "Aquarius",
+        "lon": 321.45,
+        "lat": 4.91,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Mercury": {
+        "sign": "Taurus",
+        "lon": 49.37,
+        "lat": -0.27,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Venus": {
+        "sign": "Aries",
+        "lon": 10.89,
+        "lat": -0.19,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Mars": {
+        "sign": "Leo",
+        "lon": 127.63,
+        "lat": 1.75,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Jupiter": {
+        "sign": "Libra",
+        "lon": 185.28,
+        "lat": 1.51,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Saturn": {
+        "sign": "Aquarius",
+        "lon": 329.7,
+        "lat": -1.24,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "North Node": {
+        "sign": "Sagittarius",
+        "lon": 253.41,
+        "lat": 0,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "South Node": {
+        "sign": "Gemini",
+        "lon": 73.41,
+        "lat": 0,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Syzygy": {
+        "sign": "Scorpio",
+        "lon": 225.63,
+        "lat": -2.35,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      },
+      "Pars Fortuna": {
+        "sign": "Gemini",
+        "lon": 65.59,
+        "lat": 0,
+        "house": null,
+        "speed": 0,
+        "retrograde": false
+      }
+    },
+    "houses": {
+      "House1": {
+        "sign": "Virgo",
+        "lon": 156.78
+      },
+      "House2": {
+        "sign": "Libra",
+        "lon": 184.38
+      },
+      "House3": {
+        "sign": "Scorpio",
+        "lon": 211.69
+      },
+      "House4": {
+        "sign": "Scorpio",
+        "lon": 237.31
+      },
+      "House5": {
+        "sign": "Sagittarius",
+        "lon": 269.57
+      },
+      "House6": {
+        "sign": "Aquarius",
+        "lon": 301.77
+      },
+      "House7": {
+        "sign": "Pisces",
+        "lon": 336.78
+      },
+      "House8": {
+        "sign": "Aries",
+        "lon": 4.38
+      },
+      "House9": {
+        "sign": "Taurus",
+        "lon": 31.69
+      },
+      "House10": {
+        "sign": "Taurus",
+        "lon": 57.31
+      },
+      "House11": {
+        "sign": "Gemini",
+        "lon": 89.57
+      },
+      "House12": {
+        "sign": "Leo",
+        "lon": 121.77
+      }
+    },
+    "aspects": [
+      {
+        "p1": "Sun",
+        "p2": "Moon",
+        "type": "Square",
+        "orb": 1.19
+      },
+      {
+        "p1": "Sun",
+        "p2": "Mercury",
+        "type": "Conjunction",
+        "orb": 3.27
+      },
+      {
+        "p1": "Sun",
+        "p2": "Saturn",
+        "type": "Square",
+        "orb": 7.06
+      },
+      {
+        "p1": "Sun",
+        "p2": "Syzygy",
+        "type": "Opposition",
+        "orb": 7.01
+      },
+      {
+        "p1": "Moon",
+        "p2": "Mercury",
+        "type": "Square",
+        "orb": 2.08
+      },
+      {
+        "p1": "Moon",
+        "p2": "Syzygy",
+        "type": "Square",
+        "orb": 5.82
+      },
+      {
+        "p1": "Mercury",
+        "p2": "Syzygy",
+        "type": "Opposition",
+        "orb": 3.74
+      },
+      {
+        "p1": "Venus",
+        "p2": "Mars",
+        "type": "Trine",
+        "orb": 3.27
+      },
+      {
+        "p1": "Venus",
+        "p2": "Jupiter",
+        "type": "Opposition",
+        "orb": 5.61
+      },
+      {
+        "p1": "Venus",
+        "p2": "North Node",
+        "type": "Trine",
+        "orb": 2.52
+      },
+      {
+        "p1": "Venus",
+        "p2": "South Node",
+        "type": "Sextile",
+        "orb": 2.52
+      },
+      {
+        "p1": "Venus",
+        "p2": "Pars Fortuna",
+        "type": "Sextile",
+        "orb": 5.3
+      },
+      {
+        "p1": "Mars",
+        "p2": "Jupiter",
+        "type": "Sextile",
+        "orb": 2.35
+      },
+      {
+        "p1": "Mars",
+        "p2": "North Node",
+        "type": "Trine",
+        "orb": 5.79
+      },
+      {
+        "p1": "Mars",
+        "p2": "South Node",
+        "type": "Sextile",
+        "orb": 5.79
+      },
+      {
+        "p1": "Mars",
+        "p2": "Syzygy",
+        "type": "Square",
+        "orb": 8
+      },
+      {
+        "p1": "Mars",
+        "p2": "Pars Fortuna",
+        "type": "Sextile",
+        "orb": 2.03
+      },
+      {
+        "p1": "Jupiter",
+        "p2": "Pars Fortuna",
+        "type": "Trine",
+        "orb": 0.31
+      },
+      {
+        "p1": "Saturn",
+        "p2": "Pars Fortuna",
+        "type": "Square",
+        "orb": 5.89
+      },
+      {
+        "p1": "North Node",
+        "p2": "South Node",
+        "type": "Opposition",
+        "orb": 0
+      },
+      {
+        "p1": "North Node",
+        "p2": "Pars Fortuna",
+        "type": "Opposition",
+        "orb": 7.82
+      },
+      {
+        "p1": "South Node",
+        "p2": "Pars Fortuna",
+        "type": "Conjunction",
+        "orb": 7.82
+      }
+    ],
+    "angles": {
+      "Ascendant": {
+        "lon": 156.78,
+        "sign": "Virgo"
+      },
+      "Midheaven": {
+        "lon": 57.31,
+        "sign": "Taurus"
+      }
+    },
+    "chart_type": "natal"
+  }
+}
